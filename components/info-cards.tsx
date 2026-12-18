@@ -71,7 +71,7 @@ export default function InfoCards() {
             </div>
             <figure className="lg:w-1/2">
               <Image
-                src="/assets/locked-in.png"
+                src="/assets/locked-in.jpg"
                 alt="Students working on robotics projects"
                 width={600}
                 height={600}
